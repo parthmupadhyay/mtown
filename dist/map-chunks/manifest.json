@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "origin": {
+    "lat0": 18.94,
+    "lon0": 72.823,
+    "earthRadiusM": 6378137
+  },
+  "chunkSize": 250,
+  "bounds": {
+    "minCx": -7,
+    "maxCx": 2,
+    "minCz": -8,
+    "maxCz": 7,
+    "minX": -1600,
+    "maxX": 750,
+    "minZ": -1850,
+    "maxZ": 2000
+  },
+  "spawnPoint": {
+    "x": 52.13,
+    "y": 0,
+    "z": -249.21,
+    "yaw": 0.2842
+  },
+  "chunks": [
+    {
+      "key": "-7_-8",
+      "cx": -7,
+      "cz": -8,
+      "file": "chunk_-7_-8.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-7_-7",
+      "cx": -7,
+      "cz": -7,
+      "file": "chunk_-7_-7.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-6_-8",
+      "cx": -6,
+      "cz": -8,
+      "file": "chunk_-6_-8.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-6_-7",
+      "cx": -6,
+      "cz": -7,
+      "file": "chunk_-6_-7.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-5_-8",
+      "cx": -5,
+      "cz": -8,
+      "file": "chunk_-5_-8.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-5_-7",
+      "cx": -5,
+      "cz": -7,
+      "file": "chunk_-5_-7.json",
+      "buildingCount": 0,
+      "roadCount": 3
+    },
+    {
+      "key": "-4_-8",
+      "cx": -4,
+      "cz": -8,
+      "file": "chunk_-4_-8.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-4_-7",
+      "cx": -4,
+      "cz": -7,
+      "file": "chunk_-4_-7.json",
+      "buildingCount": 0,
+      "roadCount": 2
+    },
+    {
+      "key": "-4_-6",
+      "cx": -4,
+      "cz": -6,
+      "file": "chunk_-4_-6.json",
+      "buildingCount": 0,
+      "roadCount": 2
+    },
+    {
+      "key": "-3_-8",
+      "cx": -3,
+      "cz": -8,
+      "file": "chunk_-3_-8.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-3_-7",
+      "cx": -3,
+      "cz": -7,
+      "file": "chunk_-3_-7.json",
+      "buildingCount": 7,
+      "roadCount": 5
+    },
+    {
+      "key": "-3_-6",
+      "cx": -3,
+      "cz": -6,
+      "file": "chunk_-3_-6.json",
+      "buildingCount": 2,
+      "roadCount": 6
+    },
+    {
+      "key": "-3_-5",
+      "cx": -3,
+      "cz": -5,
+      "file": "chunk_-3_-5.json",
+      "buildingCount": 0,
+      "roadCount": 2
+    },
+    {
+      "key": "-3_6",
+      "cx": -3,
+      "cz": 6,
+      "file": "chunk_-3_6.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-2_-8",
+      "cx": -2,
+      "cz": -8,
+      "file": "chunk_-2_-8.json",
+      "buildingCount": 0,
+      "roadCount": 2
+    },
+    {
+      "key": "-2_-7",
+      "cx": -2,
+      "cz": -7,
+      "file": "chunk_-2_-7.json",
+      "buildingCount": 22,
+      "roadCount": 35
+    },
+    {
+      "key": "-2_-6",
+      "cx": -2,
+      "cz": -6,
+      "file": "chunk_-2_-6.json",
+      "buildingCount": 19,
+      "roadCount": 14
+    },
+    {
+      "key": "-2_-5",
+      "cx": -2,
+      "cz": -5,
+      "file": "chunk_-2_-5.json",
+      "buildingCount": 11,
+      "roadCount": 22
+    },
+    {
+      "key": "-2_-4",
+      "cx": -2,
+      "cz": -4,
+      "file": "chunk_-2_-4.json",
+      "buildingCount": 0,
+      "roadCount": 3
+    },
+    {
+      "key": "-2_5",
+      "cx": -2,
+      "cz": 5,
+      "file": "chunk_-2_5.json",
+      "buildingCount": 1,
+      "roadCount": 12
+    },
+    {
+      "key": "-2_6",
+      "cx": -2,
+      "cz": 6,
+      "file": "chunk_-2_6.json",
+      "buildingCount": 10,
+      "roadCount": 11
+    },
+    {
+      "key": "-2_7",
+      "cx": -2,
+      "cz": 7,
+      "file": "chunk_-2_7.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "-1_-8",
+      "cx": -1,
+      "cz": -8,
+      "file": "chunk_-1_-8.json",
+      "buildingCount": 0,
+      "roadCount": 3
+    },
+    {
+      "key": "-1_-7",
+      "cx": -1,
+      "cz": -7,
+      "file": "chunk_-1_-7.json",
+      "buildingCount": 28,
+      "roadCount": 29
+    },
+    {
+      "key": "-1_-6",
+      "cx": -1,
+      "cz": -6,
+      "file": "chunk_-1_-6.json",
+      "buildingCount": 25,
+      "roadCount": 24
+    },
+    {
+      "key": "-1_-5",
+      "cx": -1,
+      "cz": -5,
+      "file": "chunk_-1_-5.json",
+      "buildingCount": 31,
+      "roadCount": 22
+    },
+    {
+      "key": "-1_-4",
+      "cx": -1,
+      "cz": -4,
+      "file": "chunk_-1_-4.json",
+      "buildingCount": 5,
+      "roadCount": 6
+    },
+    {
+      "key": "-1_-3",
+      "cx": -1,
+      "cz": -3,
+      "file": "chunk_-1_-3.json",
+      "buildingCount": 0,
+      "roadCount": 11
+    },
+    {
+      "key": "-1_-2",
+      "cx": -1,
+      "cz": -2,
+      "file": "chunk_-1_-2.json",
+      "buildingCount": 0,
+      "roadCount": 8
+    },
+    {
+      "key": "-1_3",
+      "cx": -1,
+      "cz": 3,
+      "file": "chunk_-1_3.json",
+      "buildingCount": 0,
+      "roadCount": 10
+    },
+    {
+      "key": "-1_4",
+      "cx": -1,
+      "cz": 4,
+      "file": "chunk_-1_4.json",
+      "buildingCount": 8,
+      "roadCount": 23
+    },
+    {
+      "key": "-1_5",
+      "cx": -1,
+      "cz": 5,
+      "file": "chunk_-1_5.json",
+      "buildingCount": 8,
+      "roadCount": 20
+    },
+    {
+      "key": "-1_6",
+      "cx": -1,
+      "cz": 6,
+      "file": "chunk_-1_6.json",
+      "buildingCount": 8,
+      "roadCount": 18
+    },
+    {
+      "key": "-1_7",
+      "cx": -1,
+      "cz": 7,
+      "file": "chunk_-1_7.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "0_-8",
+      "cx": 0,
+      "cz": -8,
+      "file": "chunk_0_-8.json",
+      "buildingCount": 0,
+      "roadCount": 3
+    },
+    {
+      "key": "0_-7",
+      "cx": 0,
+      "cz": -7,
+      "file": "chunk_0_-7.json",
+      "buildingCount": 5,
+      "roadCount": 21
+    },
+    {
+      "key": "0_-6",
+      "cx": 0,
+      "cz": -6,
+      "file": "chunk_0_-6.json",
+      "buildingCount": 23,
+      "roadCount": 31
+    },
+    {
+      "key": "0_-5",
+      "cx": 0,
+      "cz": -5,
+      "file": "chunk_0_-5.json",
+      "buildingCount": 25,
+      "roadCount": 31
+    },
+    {
+      "key": "0_-4",
+      "cx": 0,
+      "cz": -4,
+      "file": "chunk_0_-4.json",
+      "buildingCount": 31,
+      "roadCount": 21
+    },
+    {
+      "key": "0_-3",
+      "cx": 0,
+      "cz": -3,
+      "file": "chunk_0_-3.json",
+      "buildingCount": 14,
+      "roadCount": 19
+    },
+    {
+      "key": "0_-2",
+      "cx": 0,
+      "cz": -2,
+      "file": "chunk_0_-2.json",
+      "buildingCount": 21,
+      "roadCount": 36
+    },
+    {
+      "key": "0_-1",
+      "cx": 0,
+      "cz": -1,
+      "file": "chunk_0_-1.json",
+      "buildingCount": 14,
+      "roadCount": 5
+    },
+    {
+      "key": "0_0",
+      "cx": 0,
+      "cz": 0,
+      "file": "chunk_0_0.json",
+      "buildingCount": 6,
+      "roadCount": 2
+    },
+    {
+      "key": "0_1",
+      "cx": 0,
+      "cz": 1,
+      "file": "chunk_0_1.json",
+      "buildingCount": 12,
+      "roadCount": 44
+    },
+    {
+      "key": "0_2",
+      "cx": 0,
+      "cz": 2,
+      "file": "chunk_0_2.json",
+      "buildingCount": 16,
+      "roadCount": 34
+    },
+    {
+      "key": "0_3",
+      "cx": 0,
+      "cz": 3,
+      "file": "chunk_0_3.json",
+      "buildingCount": 9,
+      "roadCount": 17
+    },
+    {
+      "key": "0_4",
+      "cx": 0,
+      "cz": 4,
+      "file": "chunk_0_4.json",
+      "buildingCount": 18,
+      "roadCount": 28
+    },
+    {
+      "key": "0_5",
+      "cx": 0,
+      "cz": 5,
+      "file": "chunk_0_5.json",
+      "buildingCount": 1,
+      "roadCount": 6
+    },
+    {
+      "key": "0_6",
+      "cx": 0,
+      "cz": 6,
+      "file": "chunk_0_6.json",
+      "buildingCount": 9,
+      "roadCount": 15
+    },
+    {
+      "key": "0_7",
+      "cx": 0,
+      "cz": 7,
+      "file": "chunk_0_7.json",
+      "buildingCount": 0,
+      "roadCount": 0
+    },
+    {
+      "key": "1_-8",
+      "cx": 1,
+      "cz": -8,
+      "file": "chunk_1_-8.json",
+      "buildingCount": 0,
+      "roadCount": 3
+    },
+    {
+      "key": "1_-7",
+      "cx": 1,
+      "cz": -7,
+      "file": "chunk_1_-7.json",
+      "buildingCount": 9,
+      "roadCount": 29
+    },
+    {
+      "key": "1_-6",
+      "cx": 1,
+      "cz": -6,
+      "file": "chunk_1_-6.json",
+      "buildingCount": 22,
+      "roadCount": 48
+    },
+    {
+      "key": "1_-5",
+      "cx": 1,
+      "cz": -5,
+      "file": "chunk_1_-5.json",
+      "buildingCount": 35,
+      "roadCount": 27
+    },
+    {
+      "key": "1_-4",
+      "cx": 1,
+      "cz": -4,
+      "file": "chunk_1_-4.json",
+      "buildingCount": 67,
+      "roadCount": 34
+    },
+    {
+      "key": "1_-3",
+      "cx": 1,
+      "cz": -3,
+      "file": "chunk_1_-3.json",
+      "buildingCount": 51,
+      "roadCount": 31
+    },
+    {
+      "key": "1_-2",
+      "cx": 1,
+      "cz": -2,
+      "file": "chunk_1_-2.json",
+      "buildingCount": 70,
+      "roadCount": 33
+    },
+    {
+      "key": "1_-1",
+      "cx": 1,
+      "cz": -1,
+      "file": "chunk_1_-1.json",
+      "buildingCount": 19,
+      "roadCount": 9
+    },
+    {
+      "key": "1_0",
+      "cx": 1,
+      "cz": 0,
+      "file": "chunk_1_0.json",
+      "buildingCount": 4,
+      "roadCount": 10
+    },
+    {
+      "key": "1_1",
+      "cx": 1,
+      "cz": 1,
+      "file": "chunk_1_1.json",
+      "buildingCount": 18,
+      "roadCount": 51
+    },
+    {
+      "key": "1_2",
+      "cx": 1,
+      "cz": 2,
+      "file": "chunk_1_2.json",
+      "buildingCount": 26,
+      "roadCount": 9
+    },
+    {
+      "key": "1_3",
+      "cx": 1,
+      "cz": 3,
+      "file": "chunk_1_3.json",
+      "buildingCount": 14,
+      "roadCount": 17
+    },
+    {
+      "key": "1_4",
+      "cx": 1,
+      "cz": 4,
+      "file": "chunk_1_4.json",
+      "buildingCount": 23,
+      "roadCount": 29
+    },
+    {
+      "key": "1_5",
+      "cx": 1,
+      "cz": 5,
+      "file": "chunk_1_5.json",
+      "buildingCount": 8,
+      "roadCount": 20
+    },
+    {
+      "key": "1_6",
+      "cx": 1,
+      "cz": 6,
+      "file": "chunk_1_6.json",
+      "buildingCount": 12,
+      "roadCount": 26
+    },
+    {
+      "key": "1_7",
+      "cx": 1,
+      "cz": 7,
+      "file": "chunk_1_7.json",
+      "buildingCount": 0,
+      "roadCount": 2
+    },
+    {
+      "key": "2_-8",
+      "cx": 2,
+      "cz": -8,
+      "file": "chunk_2_-8.json",
+      "buildingCount": 0,
+      "roadCount": 1
+    },
+    {
+      "key": "2_-7",
+      "cx": 2,
+      "cz": -7,
+      "file": "chunk_2_-7.json",
+      "buildingCount": 1,
+      "roadCount": 7
+    },
+    {
+      "key": "2_-6",
+      "cx": 2,
+      "cz": -6,
+      "file": "chunk_2_-6.json",
+      "buildingCount": 20,
+      "roadCount": 8
+    },
+    {
+      "key": "2_-5",
+      "cx": 2,
+      "cz": -5,
+      "file": "chunk_2_-5.json",
+      "buildingCount": 8,
+      "roadCount": 13
+    },
+    {
+      "key": "2_-4",
+      "cx": 2,
+      "cz": -4,
+      "file": "chunk_2_-4.json",
+      "buildingCount": 4,
+      "roadCount": 8
+    },
+    {
+      "key": "2_-3",
+      "cx": 2,
+      "cz": -3,
+      "file": "chunk_2_-3.json",
+      "buildingCount": 12,
+      "roadCount": 13
+    },
+    {
+      "key": "2_-2",
+      "cx": 2,
+      "cz": -2,
+      "file": "chunk_2_-2.json",
+      "buildingCount": 7,
+      "roadCount": 21
+    },
+    {
+      "key": "2_-1",
+      "cx": 2,
+      "cz": -1,
+      "file": "chunk_2_-1.json",
+      "buildingCount": 8,
+      "roadCount": 4
+    },
+    {
+      "key": "2_0",
+      "cx": 2,
+      "cz": 0,
+      "file": "chunk_2_0.json",
+      "buildingCount": 3,
+      "roadCount": 3
+    },
+    {
+      "key": "2_1",
+      "cx": 2,
+      "cz": 1,
+      "file": "chunk_2_1.json",
+      "buildingCount": 4,
+      "roadCount": 3
+    },
+    {
+      "key": "2_2",
+      "cx": 2,
+      "cz": 2,
+      "file": "chunk_2_2.json",
+      "buildingCount": 3,
+      "roadCount": 2
+    },
+    {
+      "key": "2_3",
+      "cx": 2,
+      "cz": 3,
+      "file": "chunk_2_3.json",
+      "buildingCount": 4,
+      "roadCount": 17
+    },
+    {
+      "key": "2_4",
+      "cx": 2,
+      "cz": 4,
+      "file": "chunk_2_4.json",
+      "buildingCount": 7,
+      "roadCount": 1
+    },
+    {
+      "key": "2_5",
+      "cx": 2,
+      "cz": 5,
+      "file": "chunk_2_5.json",
+      "buildingCount": 7,
+      "roadCount": 2
+    },
+    {
+      "key": "2_6",
+      "cx": 2,
+      "cz": 6,
+      "file": "chunk_2_6.json",
+      "buildingCount": 2,
+      "roadCount": 4
+    },
+    {
+      "key": "2_7",
+      "cx": 2,
+      "cz": 7,
+      "file": "chunk_2_7.json",
+      "buildingCount": 0,
+      "roadCount": 1
+    }
+  ],
+  "stats": {
+    "roadNodeCount": 537,
+    "roadEdgeCount": 1048,
+    "seawallPointCount": 342,
+    "buildingCount": 857
+  }
+}
